@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Blogs & Insights | Pioneer Methodical Pvt Ltd</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="css/pages.css">
+
+    <script src="js/pages.js" defer></script>
+
+</head>
+
+<body data-page="blogs">
+
+    <div id="siteHeader"></div>
+
+    <main>
+
+        <section class="page-banner">
+
+            <img
+                class="banner-image"
+                src="https://sashahealthcare.com/wp-content/uploads/2025/12/Philips-Azurion-3-2.png"
+                alt="Medical imaging technology"
+            >
+
+            <div class="banner-overlay"></div>
+
+            <div class="container banner-content">
+
+                <div class="banner-label">
+
+                    <span></span>
+
+                    PIONEER METHODICAL PVT LTD
+
+                </div>
+
+                <h1>Blogs & <span>Insights</span></h1>
+
+                <p>
+                    Explore medical imaging technology, equipment
+                    selection and maintenance planning.
+                </p>
+
+                <nav class="breadcrumb" aria-label="Breadcrumb">
+
+                    <a href="index.html">
+
+                        <i class="fa-solid fa-house"></i>
+
+                        Home
+
+                    </a>
+
+                    <i class="fa-solid fa-chevron-right"></i>
+
+                    <span>Blogs</span>
+
+                </nav>
+
+            </div>
+
+        </section>
+
+        <section class="section">
+
+            <div class="container">
+
+                <article class="featured-blog reveal">
+
+                    <div class="featured-image">
+
+                        <img
+                            src="https://sashahealthcare.com/wp-content/uploads/2025/11/Siemens-Magnetom-Skyra-3T-2.png"
+                            alt="Siemens Magnetom Skyra MRI system"
+                        >
+
+                        <span>
+                            <i class="fa-solid fa-star"></i>
+                            Featured Article
+                        </span>
+
+                    </div>
+
+                    <div class="featured-content">
+
+                        <div class="section-label">
+                            MRI TECHNOLOGY
+                        </div>
+
+                        <h2>
+                            Choosing Between
+                            <span>1.5T and 3T MRI Systems</span>
+                        </h2>
+
+                        <p>
+                            Understand the questions to ask when comparing
+                            MRI field strengths, equipment configurations,
+                            installation requirements and operating costs.
+                        </p>
+
+                        <button class="primary-btn" data-article="0">
+
+                            Read Full Article
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </button>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <section class="section light-section">
+
+            <div class="container">
+
+                <div class="section-heading center reveal">
+
+                    <div class="section-label">
+                        KNOWLEDGE CENTRE
+                    </div>
+
+                    <h2>
+                        Explore Our
+                        <span>Articles</span>
+                    </h2>
+
+                    <p>
+                        Practical equipment planning information for
+                        healthcare organisations.
+                    </p>
+
+                </div>
+
+                <div class="blog-toolbar">
+
+                    <div class="blog-filters">
+
+                        <button class="blog-filter active" data-category="All" aria-pressed="true">
+                            All Articles
+                        </button>
+
+                        <button class="blog-filter" data-category="MRI" aria-pressed="false">
+                            MRI
+                        </button>
+
+                        <button class="blog-filter" data-category="CT Scan" aria-pressed="false">
+                            CT Scan
+                        </button>
+
+                        <button class="blog-filter" data-category="Maintenance" aria-pressed="false">
+                            Maintenance
+                        </button>
+
+                        <button class="blog-filter" data-category="Equipment" aria-pressed="false">
+                            Equipment
+                        </button>
+
+                    </div>
+
+                    <div class="blog-search">
+
+                        <i class="fa-solid fa-magnifying-glass"></i>
+
+                        <input
+                            type="search"
+                            id="blogSearch"
+                            placeholder="Search articles..."
+                            aria-label="Search articles"
+                        >
+
+                    </div>
+
+                </div>
+
+                <div class="blog-grid" id="blogGrid"></div>
+
+                <div class="empty-blog" id="emptyBlog" hidden>
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    <h3>No articles found</h3>
+
+                    <p>Try another search or category.</p>
+
+                    <button class="primary-btn" id="resetBlogs">
+                        Show All Articles
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="cta-section">
+
+            <div class="container cta-inner">
+
+                <div>
+
+                    <span>EXPLORE OUR EQUIPMENT</span>
+
+                    <h2>Looking For Medical Imaging Systems?</h2>
+
+                    <p>Browse our complete equipment catalogue.</p>
+
+                </div>
+
+                <a href="products.html" class="white-btn">
+
+                    Explore Products
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <dialog class="article-dialog" id="articleDialog" aria-labelledby="articleTitle">
+
+        <button
+            type="button"
+            class="article-close"
+            id="articleClose"
+            aria-label="Close article"
+        >
+
+            <i class="fa-solid fa-xmark"></i>
+
+        </button>
+
+        <div id="articleContent"></div>
+
+    </dialog>
+
+    <div id="siteFooter"></div>
+
+</body>
+
+</html>
